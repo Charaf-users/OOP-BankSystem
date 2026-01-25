@@ -1,0 +1,60 @@
+﻿  Main.cpp
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsString.h(42,25): warning C4267: 'return' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'Main.cpp')
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsString.h(47,29): warning C4267: 'return' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'Main.cpp')
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsString.h(59,30): warning C4267: '=' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'Main.cpp')
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsString.h(196,29): warning C4267: 'return' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'Main.cpp')
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsString.h(327,30): warning C4267: '=' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'Main.cpp')
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsString.h(375,22): warning C4267: 'initialisation' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'Main.cpp')
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\ClsDate.h(1015,13): warning C4267: 'initialisation' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'Main.cpp')
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\ClsDate.h(1018,17): warning C4267: '=' : conversion de 'size_t' en 'short', perte possible de données
+  (compiler le fichier source 'Main.cpp')
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\ClsUtility.h(64,5): warning C4102: 'defualt' : étiquette non référencée
+  (compiler le fichier source 'Main.cpp')
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsUser.h(203,12): warning C4240: extension non standard utilisée : accès à 'clsUser::stRegisterLoginRecord' défini maintenant comme 'public', était précédemment défini comme 'private'
+  (compiler le fichier source 'Main.cpp')
+      C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsUser.h(30,12):
+      voir la déclaration de 'clsUser::stRegisterLoginRecord'
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsBankClient.h(208,9): warning C4240: extension non standard utilisée : accès à 'clsBankClient::stTransferLog' défini maintenant comme 'public', était précédemment défini comme 'private'
+  (compiler le fichier source 'Main.cpp')
+      C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsBankClient.h(29,9):
+      voir la déclaration de 'clsBankClient::stTransferLog'
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsBankClient.h(37,40): warning C4244: 'argument' : conversion de 'double' en 'float', perte possible de données
+  (compiler le fichier source 'Main.cpp')
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsBankClient.h(427,22): warning C4244: '+=' : conversion de 'double' en 'float', perte possible de données
+  (compiler le fichier source 'Main.cpp')
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsBankClient.h(440,23): warning C4244: '-=' : conversion de 'double' en 'float', perte possible de données
+  (compiler le fichier source 'Main.cpp')
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsTotalBalancesScreen.h(54,89): warning C4244: 'argument' : conversion de 'double' en 'int', perte possible de données
+  (compiler le fichier source 'Main.cpp')
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsTransferScreen.h(97,25): warning C4129: « T » : séquence d’échappement de caractères non reconnue
+  (compiler le fichier source 'Main.cpp')
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsCurrency.h(28,8): warning C4244: 'argument' : conversion de 'double' en 'float', perte possible de données
+  (compiler le fichier source 'Main.cpp')
+  
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsBankClient.h(362,1): warning C4715: 'clsBankClient::Save' : les chemins de contrôle ne retournent pas tous une valeur
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsUser.h(361,1): warning C4715: 'clsUser::Save' : les chemins de contrôle ne retournent pas tous une valeur
+C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\clsBankClient.h(443,1): warning C4715: 'clsBankClient::Withdraw' : les chemins de contrôle ne retournent pas tous une valeur
+  Bank-System.vcxproj -> C:\Users\charaf eddine jador\OneDrive\Desktop\OOP-Bank-System\Bank-System\x64\Debug\Bank-System.exe
